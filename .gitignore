@@ -1,0 +1,8 @@
+# 대회 이미지와 여기서 나온 파일은 올리지 않는다
+data/
+work/
+*.npy
+*.pkl
+*.csv
+__pycache__/
+.pytest_cache/
